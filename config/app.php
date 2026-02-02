@@ -27,6 +27,7 @@ return [
     */
 
     'env' => env('APP_ENV', 'production'),
+    'main_domain' => env('APP_MAIN_DOMAIN', 'mtenancy.test'),
 
     /*
     |--------------------------------------------------------------------------
